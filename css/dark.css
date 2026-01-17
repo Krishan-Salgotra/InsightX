@@ -1,0 +1,14 @@
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark .kpi,
+body.dark canvas {
+  background: #1e1e1e;
+}
+
+body.dark .navbar,
+body.dark footer {
+  background: #000;
+}
